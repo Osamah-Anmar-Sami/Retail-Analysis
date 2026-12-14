@@ -114,6 +114,20 @@ jupyter notebook
 
 ---
 
-## 📄 License
+---
 
-This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
+## 📌 Project Summary
+
+**Retail Sales & Business Performance Analytics** demonstrates an end-to-end approach to transforming raw international retail data into meaningful business insights through **Python-based Data Curation, Exploratory Data Analysis (EDA), and Tableau Business Intelligence**.
+
+The project combines financial and profitability analysis, product performance evaluation, operational analytics, customer segmentation, and cohort retention to provide a comprehensive understanding of retail business performance across five countries.
+
+By analyzing **302,010 orders**, **86,765 customers**, and **772,266 units sold**, the project explores revenue drivers, gross profit margins, purchasing behavior, product demand, operational performance, and customer retention patterns.
+
+The analytical workflow emphasizes data quality, feature engineering, statistical exploration, business KPI development, and interactive data visualization.
+
+**Project Focus:**
+
+Retail Analytics | Data Curation | Exploratory Data Analysis | Financial Analysis | Profitability Analysis | Product Analytics | Customer Segmentation | RFM Analysis | Cohort Analysis | Retention Analysis | Business Intelligence | Python | Pandas | Tableau
+
+---
