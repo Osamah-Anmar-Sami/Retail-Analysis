@@ -1,165 +1,119 @@
-# Retail Data Analysis
+# Retail Sales & Business Performance Analytics
 
-## 1. Overview
+[![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)](https://www.python.org/)
+[![Pandas](https://img.shields.io/badge/Pandas-Data%20Curation-150458?logo=pandas&logoColor=white)](https://pandas.pydata.org/)
+[![Tableau](https://img.shields.io/badge/Tableau-Interactive%20Dashboard-E97627?logo=tableau&logoColor=white)](https://public.tableau.com/views/AnalysisMultipleCountriesRetailData/AnalysisRetail?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-This project focuses on **Data Curation and Exploratory Data Analysis (EDA)** using Python and Tableau on retail transactional data for multiple countries.
+## 📌 Project Overview
 
-The data curation process involves handling missing values, removing duplicates, correcting data types, renaming columns, creating new features, and improving data consistency to prepare the dataset for analysis.
+This project delivers an end-to-end **Data Curation, Exploratory Data Analysis (EDA), and Business Intelligence** workflow using **Python** and **Tableau** on an international retail dataset spanning five countries (`March 2023 – February 2024`).
 
-The EDA process applies Univariate, Bivariate, and Multivariate Analysis to identify patterns, relationships, trends, and meaningful insights related to customers, products, transactions, and retail performance.
+Covering **302,010 orders**, **86,765 customers**, **772,266 units sold**, and **315 unique products** generating **$87.13M in total revenue**, the analysis uncovers key drivers of profitability, product volume-to-margin trade-offs, operational bottlenecks, customer RFM segments, and monthly cohort retention.
 
-## 2. Project Objectives
+🔗 **[Explore the Live Interactive Tableau Dashboard](https://public.tableau.com/views/AnalysisMultipleCountriesRetailData/AnalysisRetail?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)**
 
-- Improve data quality through data curation and preprocessing.
-- Explore customer and transactional data.
-- Identify patterns and relationships between variables.
-- Explore product and category performance.
-- Compare retail performance across multiple countries.
-- Discover meaningful trends and insights.
-- Present analytical findings through interactive Tableau dashboards.
+---
 
-## 3. Tools & Technologies
+## 🎯 Project Objectives
 
-**Programming Language:**
-- Python
+- **Data Curation & Enrichment:** Clean, deduplicate, standardize, and engineer key business metrics (COGS, Gross Profit, Profit Margins, RFM Segments, and Acquisition Cohorts).
+- **Financial & Profitability Analysis:** Evaluate revenue, Cost of Goods Sold (COGS), gross profit, and margin performance across product hierarchies.
+- **Temporal & MoM Trend Analysis:** Track seasonal, quarterly, monthly, daily, hourly, and Month-over-Month (MoM) sales performance.
+- **Geographic Benchmarking:** Compare retail activity across the **USA, Canada, UK, Germany, and Australia** down to the state and city levels.
+- **Product Demand & Margin Strategy:** Contrast high-volume categories against high-margin product lines.
+- **Operational & Order Fulfillment:** Assess shipping speed preferences, order delivery rates, payment methods, and customer rating distributions.
+- **Customer & Cohort Retention:** Segment customers via RFM modeling and track long-term monthly retention rates.
 
-**Libraries:**
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- Colorcet
+---
 
-**Data Visualization:**
-- Tableau
+## 📊 Key Analytical Highlights
 
-**Development Environment:**
-- Jupyter Notebook
+| Metric / Dimension | Key Finding |
+| :--- | :--- |
+| **Total Revenue & Profit** | **$87,131,866** Revenue \| **$66,387,080** COGS \| **$20,744,787** Gross Profit (**24%** Margin) |
+| **Order & Pricing Benchmarks** | **302,010** Orders \| **$288.51** Average Order Value (AOV) \| **$273.60** Average Price \| **3** Avg. Units/Order |
+| **Category Revenue vs. Profit** | **Electronics** leads revenue (**$44.58M**) at a **16%** margin, while **Home Decor** leads gross profit (**$9.46M**) at a **28%** margin |
+| **Volume vs. Margin Leaders** | **Grocery** leads unit sales (**426,925** units, led by *Water* at `200,917` units), whereas **Clothing** achieves the highest margin (**50%**) |
+| **Temporal Peaks** | Peak sales occur in **August** (**$7.51M**), **Spring** (**$22.05M**), **Q3** (**$22.04M**), and on **Thursdays** (**$12.66M**) |
+| **Operational Metrics** | **43%** Delivered Order Rate (`130,502` orders); **35%** Low Rating Rate (1–2 stars); **Same-Day** (`104,250`) is the top shipping choice |
+| **Customer & RFM Insights** | **86,765** Customers \| **$1,004** Avg. Customer Value \| **25%** Repeat Rate; **Loyal** (`$33.61M`) & **Champions** (`$30.23M`) drive 73%+ of revenue |
+| **Cohort Retention** | Monthly acquisition cohorts maintain a consistent **~23%–25%** post-Month-1 retention rate across subsequent months |
 
-## 4. Dataset
+---
 
-The dataset represents retail transactional data containing information about customers, purchases, products, and transaction details across five countries:
+## 📈 Tableau Dashboard Architecture
 
-- United States (USA)
-- United Kingdom (UK)
-- Canada
-- Germany
-- Australia
+The interactive Tableau workbook (**Retail Sales And Business Performance Analytics**) is organized into **8 dedicated analytical views**:
 
-**Dataset Source:** [Retail Analysis Large Dataset – Kaggle](https://www.kaggle.com/datasets/sahilprajapati143/retail-analysis-large-dataset/data)
+1. **Financial Performance:** Executive KPIs (Revenue, COGS, Gross Profit, Margin %, AOV) alongside Category, Type, and SKU-level revenue and profit rankings.
+2. **Revenue:** Multi-granularity temporal breakdowns (Season, Quarter, Month, Day of Week, Hour of Day) and revenue by RFM segment.
+3. **MoM Analysis:** Month-over-Month percentage growth and trend tracking for both order quantity and total revenue.
+4. **Country Performance:** Interactive geospatial map visualizing city- and region-level retail distribution across all five countries.
+5. **Product:** Demand vs. profitability analysis comparing total units sold against Gross Profit Margin % across categories and products.
+6. **Orders:** Operational breakdown by Order Status, Shipping Method, Payment Method, Customer Ratings, and Delivered Order Rate %.
+7. **Customer:** Demographic splits, RFM segment distribution, purchase frequency, and Top 10 vs. Bottom 10 customers by spend.
+8. **Cohort Analysis:** Acquisition cohort heatmaps tracking active returning customers and Month Retention Rate % from March 2023 to February 2024.
 
-**Dataset Description:**
+---
 
-The dataset includes customer demographics, transaction information, product details, purchasing behavior, and other retail-related attributes.
+## 🛠️ Tools & Technologies
 
-**Data Source Disclaimer:**
+- **Language:** Python 3.x
+- **Data Manipulation & Analysis:** Pandas, NumPy
+- **Visualization:** Matplotlib, Seaborn, Colorcet, Tableau Public
+- **Environment:** Jupyter Notebook
 
-The dataset was obtained from Kaggle. Its underlying records are not independently verified as actual retail transactions and should not be interpreted as confirmed real-world business data.
+---
 
-## 5. Project Workflow
+## 📂 Dataset Information
 
-### 5.1 Data Curation
+- **Source:** [Retail Analysis Large Dataset – Kaggle](https://www.kaggle.com/datasets/sahilprajapati143/retail-analysis-large-dataset/data)
+- **Geographic Coverage:** United States (USA), United Kingdom (UK), Canada, Germany, Australia
+- **Core Attributes:** Customer demographics, order timestamps, shipping & payment methods, order statuses, ratings, product hierarchy, pricing, and geographic locations.
 
-Data curation and preprocessing were performed using Python and Pandas to improve data quality and consistency.
+> **Disclaimer:** This dataset was sourced from Kaggle for analytical and portfolio purposes. Its underlying records have not been independently verified as real-world commercial transactions.
 
-Key activities include:
+---
 
-- Handling missing values.
-- Removing duplicate records.
-- Correcting data types.
-- Renaming columns.
-- Creating new features.
-- Reviewing data consistency.
-- Identifying and addressing data quality issues.
-- Preparing the cleaned dataset for further analysis.
-
-### 5.2 Exploratory Data Analysis (EDA)
-
-Exploratory Data Analysis was conducted to understand the dataset and uncover meaningful patterns and relationships.
-
-The analysis includes:
-
-**Univariate Analysis**
-- Analyzing individual variables and their distributions.
-- Exploring numerical and categorical features.
-- Identifying outliers and unusual values.
-
-**Bivariate Analysis**
-- Exploring relationships between two variables.
-- Comparing customer and purchasing characteristics.
-- Examining relationships between products, transactions, and other variables.
-
-**Multivariate Analysis**
-- Investigating relationships between multiple variables.
-- Exploring purchasing patterns across different customer and product groups.
-- Identifying patterns and potential relationships within the dataset.
-
-## 6. Tableau Dashboard
-
-Interactive dashboards were developed using Tableau to present analytical findings and explore retail data across multiple countries.
-
-**Dashboard 2026:** [View Interactive Tableau Dashboard](https://public.tableau.com/views/AnalysisMultipleCountriesRetailData/AnalysisRetail?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
-
-## 7. Repository Structure
+## 🗂️ Repository Structure
 
 ```text
 Retail-Analysis/
 │
-├── DataCuration.ipynb
-├── EDA.ipynb
-├── README.md
-├── LICENSE
-└── Dataset/
+├── DataCuration.ipynb    # Data cleaning, preprocessing, and feature engineering
+├── EDA.ipynb             # Univariate, bivariate, and multivariate exploratory analysis
+├── README.md             # Project documentation
+├── LICENSE               # MIT License
+│
+└── Dataset/              # Raw and curated dataset directory
 ```
 
-## 8. Installation & Usage
+---
 
-### Prerequisites
+## 🚀 Getting Started
 
-- Python 3.x
-- Jupyter Notebook
-
-### Clone the Repository
-
+### 1. Clone the Repository
 ```bash
 git clone https://github.com/Osamah-Anmar-Sami/Retail-Analysis.git
+cd Retail-Analysis
 ```
 
-### Install Required Libraries
-
+### 2. Install Dependencies
 ```bash
 pip install pandas numpy matplotlib seaborn colorcet
 ```
 
-### Launch Jupyter Notebook
-
+### 3. Run the Notebooks
+Launch Jupyter Notebook and execute the notebooks in sequential order:
 ```bash
 jupyter notebook
 ```
+1. **`DataCuration.ipynb`** – Cleans raw records, resolves missing/duplicate entries, standardizes data types, and generates analytical features.
+2. **`EDA.ipynb`** – Runs statistical summaries and visual exploratory analyses on the curated dataset.
 
-### Run the Notebooks
+---
 
-Execute the notebooks in the following order:
+## 📄 License
 
-1. **DataCuration.ipynb** – Perform data cleaning, preprocessing, and feature creation.
-2. **EDA.ipynb** – Perform Exploratory Data Analysis on the prepared dataset.
-
-## 9. Key Areas of Analysis
-
-The project explores several aspects of retail data:
-
-- Customer Demographics and Purchasing Behavior.
-- Product and Category Analysis.
-- Transactional Analysis.
-- Geographic and Country-Level Analysis.
-- Relationships and Patterns Across Variables.
-
-## 10. Project History
-
-The original version of this project was completed in 2025, including data cleaning, Exploratory Data Analysis, and Tableau dashboard development.
-
-The project is being further reviewed and improved to address additional data quality issues and enhance the analytical process.
-
-## 11. License
-
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
